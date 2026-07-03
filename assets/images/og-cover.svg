@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14181c"/>
+  <g opacity="0.15" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+  <rect x="90" y="90" width="46" height="46" rx="6" fill="none" stroke="#b08d3e" stroke-width="2.4"/>
+  <path d="M113 100 L113 126 M100 113 L126 113" stroke="#b08d3e" stroke-width="2.4"/>
+  <circle cx="113" cy="113" r="4.4" fill="#b08d3e"/>
+  <text x="90" y="200" font-family="Space Grotesk, Inter, sans-serif" font-size="30" font-weight="600" letter-spacing="0.5" fill="#ffffff">ABAY-GERMES</text>
+  <text x="90" y="280" font-family="Space Grotesk, Inter, sans-serif" font-size="52" font-weight="600" fill="#ffffff">AI infrastructure for the</text>
+  <text x="90" y="340" font-family="Space Grotesk, Inter, sans-serif" font-size="52" font-weight="600" fill="#ffffff">digital economy of Kazakhstan</text>
+  <text x="90" y="410" font-family="IBM Plex Mono, monospace" font-size="20" fill="#d9c496">AJAU AI — Infrastructure Intelligence Platform</text>
+  <g font-family="IBM Plex Mono, monospace" font-size="16" fill="#8b939c">
+    <text x="90" y="560">COMPANY</text>
+    <text x="90" y="582" fill="#ffffff" font-size="20">ABAY-GERMES</text>
+    <text x="330" y="560">PLATFORM</text>
+    <text x="330" y="582" fill="#ffffff" font-size="20">AJAU AI</text>
+    <text x="560" y="560" fill="#d9c496">VERTICAL 01 · LIVE</text>
+    <text x="560" y="582" fill="#ffffff" font-size="20">HouseMaster</text>
+  </g>
+</svg>
